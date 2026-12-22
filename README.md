@@ -1,133 +1,71 @@
-# Hi there, I'm Muhammad Rafif Permana Putra! 👋
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:100E08,100:FFD400&height=210&section=header&text=Muhammad%20Rafif%20Permana%20Putra&fontSize=38&fontColor=F3EFE0&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Web%20Developer&descSize=18&descAlignY=58" alt="Banner" />
 
-<div align="center">
-  
-  ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=Full-Stack+Web+Developer;AI+%26+Machine+Learning+Enthusiast;Always+Learning+New+Things)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&pause=1200&color=FFD400&center=true&vCenter=true&width=560&lines=Web+Developer+%26+IT+Support+at+Xionco;Node.js+%C2%B7+Next.js+%C2%B7+Go+%C2%B7+Laravel+%C2%B7+React;NLP+%26+RAG+with+Google+Gemini;Always+learning+new+things" alt="Typing animation" />
+</p>
 
-  [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://my-profil-theta.vercel.app/)
-  [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rafifpermana)
-  [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rafifpermana39@gmail.com)
-  [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/6285843966439)
-
-</div>
-
----
-
-## 🚀 About Me
-
-> Full-Stack Developer passionate about creating innovative web solutions
-
-I'm a **23-year-old Full-Stack Web Developer** from Blitar, Indonesia, currently studying **Computer Science at Gunadarma University**. I specialize in building modern, responsive, and user-friendly web applications with a focus on both frontend aesthetics and backend functionality.
-
-- 🔭 Currently working on AI-powered web applications
-- 🌱 Learning advanced Node.js, Laravel, and Machine Learning
-- 💡 Interested in NLP, AI integration, and modern web technologies
-- 🎯 Goal: Building scalable and impactful digital solutions
-- 📍 Based in Setu, Bekasi, West Java
+<p align="center">
+  <a href="https://rafif-permana.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-FFD400?style=for-the-badge&logo=vercel&logoColor=100E08" alt="Portfolio" /></a>
+  <a href="mailto:rafifpermana39@gmail.com"><img src="https://img.shields.io/badge/Email-100E08?style=for-the-badge&logo=gmail&logoColor=FFD400" alt="Email" /></a>
+  <a href="https://wa.me/6285843966439"><img src="https://img.shields.io/badge/WhatsApp-100E08?style=for-the-badge&logo=whatsapp&logoColor=37D67A" alt="WhatsApp" /></a>
+</p>
 
 ---
 
-## 💻 Tech Stack
+### About
 
-### Frontend Development
-<div align="left">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-</div>
+I build and maintain web applications end-to-end. At work I use Node.js, Next.js, Go, MySQL, Docker, and Cloudflare. I also like projects that bring in NLP and AI, such as the RAG chatbot API I built for my thesis.
 
-### Backend Development
-<div align="left">
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/Fiber-00ACD7?style=for-the-badge&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-</div>
+Computer Science student at Gunadarma University · Setu, Bekasi · Learning TypeScript, Java, PostgreSQL, and Oracle PL/SQL.
 
-### Database & Tools
-<div align="left">
-  <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-</div>
+### Tech stack
 
----
+**Daily** · used in almost every project
+<img src="./assets/stack-daily.svg" alt="HTML5, CSS, JavaScript, React, Tailwind CSS, Git, Figma" width="100%" />
 
-## 🎯 Featured Projects
+**Confident** · used in real projects
+<img src="./assets/stack-confident.svg" alt="Next.js, Vite, Node.js, Go, Laravel, PHP, Python, Flask, MySQL, SQL Server, Docker, Cloudflare" width="100%" />
 
-### 🌤️ **Web Cuaca**
-Weather prediction web app that fetches real-time data from BMKG using Python.
-- **Tech:** Python, BMKG API
-- **Features:** Real-time weather forecasting
+**Learning** · still learning, not my go-to yet
+<img src="./assets/stack-learning.svg" alt="TypeScript, Java, Firebase, PostgreSQL, Oracle PL/SQL, NLP" width="100%" />
 
-### ✅ **ToDo List (Rebuild)**
-Enhanced task management application with advanced features.
-- **Tech:** Vite + React, Firebase
-- **Features:** Multi-device sync, Google/Phone login, Smart reminders
-- **Improvement:** Upgraded from LocalStorage to Firebase for better scalability
+Also: REST API · RAG with Google Gemini and LangChain
 
-### 🍳 **ResepIn**
-Recipe recommendation system powered by AI.
-- **Tech:** Vite + React, Python, NLP (TF-IDF & Cosine Similarity)
-- **Features:** AI-powered recipe suggestions based on user preferences
+### GitHub activity
 
-### 📰 **BeritaIn**
-News platform with interactive features and user engagement system.
-- **Tech:** Laravel 11, Vite + React, MySQL
-- **Features:** 
-  - User comments with reply functionality
-  - Bookmark system for favorite articles
-  - Point-based moderation system to maintain content quality
-  - Admin dashboard for user monitoring
- 
-### ⚡ **API Service dengan Fiber**
-High-performance REST API built with Go and Fiber framework.
-- **Tech:** Golang, Fiber, PostgreSQL
-- **Features:** Fast routing, middleware support, JWT authentication
-- **Performance:** Sub-millisecond response time
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Rafifpermana&background=100E08&border=34322A&ring=FFD400&fire=FFD400&currStreakLabel=FFD400&currStreakNum=F3EFE0&sideNums=F3EFE0&sideLabels=A8A48E&dates=A8A48E" alt="Streak" />
+</p>
 
----
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Rafifpermana&show_icons=true&hide_border=false&bg_color=100E08&border_color=34322A&title_color=FFD400&icon_color=FFD400&text_color=F3EFE0" alt="Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rafifpermana&layout=compact&bg_color=100E08&border_color=34322A&title_color=FFD400&text_color=F3EFE0" alt="Top languages" />
+</p>
 
-## 🎓 Education & Certifications
+<img width="100%" src="https://raw.githubusercontent.com/Rafifpermana/Rafifpermana/output/github-snake-dark.svg" alt="Contribution snake" />
 
-### 🎓 Education
-- **Computer Science** | Gunadarma University (2022 - Present)
-  - Focus: Programming, Algorithms, AI, Database Management
+### Projects
 
-### 📜 Certifications & Courses
-- **Full PHP CRASH Course** - Udemy (Jan 2025 - May 2025)
-- **NodeJS Masterclass** (Express, MongoDB, OpenAI) - Udemy (Jan 2025 - May 2025)
-- **Selenium Python** (Basic + Advanced + Framework) - Udemy (Jan 2025 - May 2025)
-- **Backend Development** - Gunadarma I/O (Mar 2023)
-- **Frontend Development** - Gunadarma I/O (May 2023)
-- **UI/UX, Web Development, Data Analysis** - Myskill.com (Jul 2022 - Jul 2023)
+| Project                                                                    | What it is                                                                                                       | Stack                    |
+| -------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- | ------------------------ |
+| [ResepIn](https://github.com/Rafifpermana/ResepIn)                         | Recipe app with an NLP backend, built as my semester 6 scientific research. [Demo](https://resep-in.vercel.app/) | React, Flask, TF-IDF     |
+| Reproductive Health Chatbot API                                            | Thesis project: RAG chatbot with Google Gemini and OpenFDA safety checks                                         | Python, Flask, LangChain |
+| UMKM Hebat Landing Page                                                    | Landing page and REST API for the UMKM Hebat.id platform                                                         | React, Go                |
+| [BeritaIn](https://github.com/Rafifpermana/BeritaIn)                       | News portal with nested comments, bookmarks, and points-based moderation                                         | Laravel 11, React        |
+| [ToDoList Rebuild](https://github.com/Rafifpermana/TodoList-rebuild)       | To-do app with reminders and multi-device sync. [Demo](https://todo-list-rebuild.vercel.app/)                    | React, Firebase          |
+| [Weather App](https://github.com/Rafifpermana/Weather-App-with-vite-react) | Real-time forecasts from the BMKG API. [Demo](https://rafifpermana-weather-app-with-vite-react.vercel.app/)      | React, BMKG API          |
 
-### 🏆 Awards
-- **3rd Place O2SN** - District Level Competition (Jul 2021)
+### Experience
 
----
+- **Web Developer & IT Support**, Xionco · Jan 2026 - Present
+- **Fullstack Developer (Golang)**, UMKM Hebat.id · Oct 2025 - Feb 2026 (internship)
+- **Fullstack Developer (Laravel)**, WinniCode Official · Mar 2025 - Jul 2025 (internship)
+- **President of Student Council**, SMA Negeri 1 Ponggok · 2020 - 2022
 
-## 💼 Professional Experience
+### Education
 
-### Full-Stack Developer | WinniCode Official
-**Mar 2025 - Jul 2025**
-- Designed website mockups using Canva
-- Developed responsive frontend with React.js
-- Built comprehensive backend system with Laravel
-- Created RESTful APIs for user and admin management
+- **Computer Science (S1)**, Gunadarma University · 2022 - 2026
+- Courses: Basic Web Application Development, JavaScript Fundamental, Basic Web Application Design, SQL Server, Java, plus Udemy (PHP, Node.js, Selenium) and Gunadarma I/O (Frontend, Backend)
+- 3rd place O2SN, district level · 2021
 
-### President of Student Council | SMA Negeri 1 Ponggok
-**Jul 2020 - Jun 2022** (2 consecutive terms)
-- Led and coordinated school activities and events
-- Organized major events including Kartini Day, School Anniversary, and Class Meetings
-- Strengthened teamwork and student participation across the school
-
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD400,100:100E08&height=120&section=footer" alt="" />
