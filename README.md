@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="https://rafif-permana.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-FFD400?style=for-the-badge&logo=vercel&logoColor=100E08" alt="Portfolio" /></a>
+    <a href="https://www.linkedin.com/in/rafifpermana"><img src="https://img.shields.io/badge/LinkedIn-100E08?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0NDggNTEyIj48cGF0aCBmaWxsPSIjRkZENDAwIiBkPSJNMTAwLjI4IDQ0OEg3LjRWMTQ4LjloOTIuODh6TTUzLjc5IDEwOC4xQzI0LjA5IDEwOC4xIDAgODMuNSAwIDUzLjhhNTMuNzkgNTMuNzkgMCAwIDEgMTA3LjU4IDBjMCAyOS43LTI0LjEgNTQuMy01My43OSA1NC4zek00NDcuOSA0NDhoLTkyLjY4VjMwMi40YzAtMzQuNy0uNy03OS4yLTQ4LjI5LTc5LjItNDguMjkgMC01NS42OSAzNy43LTU1LjY5IDc2LjdWNDQ4aC05Mi43OFYxNDguOWg4OS4wOHY0MC44aDEuM2MxMi40LTIzLjUgNDIuNjktNDguMyA4Ny44OC00OC4zIDk0IDAgMTExLjI4IDYxLjkgMTExLjI4IDE0Mi4zVjQ0OHoiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
   <a href="mailto:rafifpermana39@gmail.com"><img src="https://img.shields.io/badge/Email-100E08?style=for-the-badge&logo=gmail&logoColor=FFD400" alt="Email" /></a>
   <a href="https://wa.me/6285843966439"><img src="https://img.shields.io/badge/WhatsApp-100E08?style=for-the-badge&logo=whatsapp&logoColor=37D67A" alt="WhatsApp" /></a>
 </p>
@@ -54,6 +55,7 @@ Also: REST API · RAG with Google Gemini and LangChain
 | [BeritaIn](https://github.com/Rafifpermana/BeritaIn)                       | News portal with nested comments, bookmarks, and points-based moderation                                         | Laravel 11, React        |
 | [ToDoList Rebuild](https://github.com/Rafifpermana/TodoList-rebuild)       | To-do app with reminders and multi-device sync. [Demo](https://todo-list-rebuild.vercel.app/)                    | React, Firebase          |
 | [Weather App](https://github.com/Rafifpermana/Weather-App-with-vite-react) | Real-time forecasts from the BMKG API. [Demo](https://rafifpermana-weather-app-with-vite-react.vercel.app/)      | React, BMKG API          |
+| [Prayer Reminder](https://github.com/Rafifpermana/prayer-reminder-windows) | Windows app that shows the next prayer time at the top of the screen and plays the adhan. Early version. [Download](https://github.com/Rafifpermana/prayer-reminder-windows/releases/latest) | C#, Windows Forms |
 
 ### Experience
 
